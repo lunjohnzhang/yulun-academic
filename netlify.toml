@@ -14,3 +14,15 @@
 
 [context.branch-deploy]
   command = "hugo --gc --minify --verbose -b $DEPLOY_PRIME_URL"
+
+# Recover guidance-graph download URLs that omit the publication directory.
+[[redirects]]
+  from = "/publication/g_graph/*"
+  to = "/publication/zhang2024ggo/g_graph/:splat"
+  status = 301
+
+# Preserve links to the original QD-MAPPER publication page.
+[[redirects]]
+  from = "/publication/qian2024mapf_benchmark/"
+  to = "/publication/qian2026qdmapper/"
+  status = 301

@@ -138,8 +138,8 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 32 $\times$ 32 </td>
         <td style="vertical-align: middle;"> 819, 2540</td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/pibt_random_cma-es_32x32_400_agents_four-way-move.csv" download> PIBT + CMA-ES</a></u><br></strong>
-            <strong><u><a href="g_graph/pibt_random_cma-es_piu-transfer_32x32_400_agents_four-way-move.csv" download> PIBT + PIU </a></u></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_random_cma-es_32x32_400_agents_four-way-move.csv" download> PIBT + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_random_cma-es_piu-transfer_32x32_400_agents_four-way-move.csv" download> PIBT + PIU </a></u></strong>
         </td>
     </tr>
     <tr>
@@ -148,8 +148,8 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 32 $\times$ 32 </td>
         <td style="vertical-align: middle;"> 790, 2694</td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/pibt_maze-32-32-4_cma-es_400_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
-            <strong><u><a href="g_graph/pibt_maze-32-32-4_cma-es-piu_400_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_maze-32-32-4_cma-es_400_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_maze-32-32-4_cma-es-piu_400_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
         </td>
     </tr>
     <tr>
@@ -158,8 +158,8 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 48 $\times$ 48 </td>
         <td style="vertical-align: middle;"> 2304, 9024</td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/pibt_empty-48-48_cma-es_1000_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
-            <strong><u><a href="g_graph/pibt_empty-48-48_cma-es-piu_1000_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_empty-48-48_cma-es_1000_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_empty-48-48_cma-es-piu_1000_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
         </td>
     </tr>
     <tr>
@@ -168,8 +168,8 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 64 $\times$ 64 </td>
         <td style="vertical-align: middle;"> 3270, 10298</td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/pibt_random-64-64-20_cma-es_1500_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
-            <strong><u><a href="g_graph/pibt_random-64-64-20_cma-es-piu_1500_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_random-64-64-20_cma-es_1500_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_random-64-64-20_cma-es-piu_1500_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
         </td>
     </tr>
     <tr>
@@ -178,8 +178,8 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 64 $\times$ 64 </td>
         <td style="vertical-align: middle;"> 3232, 11108 </td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/pibt_room_cma-es_64x64_1500_agents_four-way-move.csv" download> PIBT + CMA-ES</a></u><br></strong>
-            <strong><u><a href="g_graph/pibt_room_cma-es-piu-transfer_64x64_1500_agents_four-way-move.json.csv" download> PIBT + PIU </a></u></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_room_cma-es_64x64_1500_agents_four-way-move.csv" download> PIBT + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_room_cma-es-piu-transfer_64x64_1500_agents_four-way-move.json.csv" download> PIBT + PIU </a></u></strong>
         </td>
     </tr>
     <tr>
@@ -188,8 +188,8 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 64 $\times$ 81 </td>
         <td style="vertical-align: middle;"> 2445, 8782</td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/pibt_den312d_cma-es_1200_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
-            <strong><u><a href="g_graph/pibt_den312d_cma-es-piu_1200_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_den312d_cma-es_1200_agents_four-way-move_g_graph.csv" download> PIBT + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_den312d_cma-es-piu_1200_agents_four-way-move_g_graph.csv" download> PIBT + PIU </a></u></strong>
         </td>
     </tr>
     <tr>
@@ -198,9 +198,9 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 33 $\times$ 36 </td>
         <td style="vertical-align: middle;"> 948, 3126 </td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/pibt_warehouse-33x36_w_mode_cma-es_400_agents_four-way-move.csv" download> PIBT + CMA-ES</a></u><br></strong>
-            <strong><u><a href="g_graph/pibt_warehouse-33x36_w_mode_cma-es-piu-transfer_400_agents_four-way-move.csv" download> PIBT + PIU </a></u><br></strong>
-            <strong><u><a href="g_graph/kiva_33x36_human_cma-es_opt_220_agents.csv" download> RHCR + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_warehouse-33x36_w_mode_cma-es_400_agents_four-way-move.csv" download> PIBT + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/pibt_warehouse-33x36_w_mode_cma-es-piu-transfer_400_agents_four-way-move.csv" download> PIBT + PIU </a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/kiva_33x36_human_cma-es_opt_220_agents.csv" download> RHCR + CMA-ES</a></u><br></strong>
         </td>
     </tr>
     <tr>
@@ -209,7 +209,7 @@ For more information about the maps, please refer to the original paper or [MAPF
         <td style="vertical-align: middle;"> 17 $\times$ 20 </td>
         <td style="vertical-align: middle;"> 320, 1158 </td>
         <td style="vertical-align: middle;">
-            <strong><u><a href="g_graph/kiva_dpp_17x20_human_cma-es_opt_88_agents.csv" download> DPP + CMA-ES</a></u><br></strong>
+            <strong><u><a href="/publication/zhang2024ggo/g_graph/kiva_dpp_17x20_human_cma-es_opt_88_agents.csv" download> DPP + CMA-ES</a></u><br></strong>
         </td>
     </tr>
 </table>
