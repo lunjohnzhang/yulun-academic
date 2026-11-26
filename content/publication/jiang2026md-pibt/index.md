@@ -41,9 +41,9 @@ featured: false
 url_pdf: "https://arxiv.org/pdf/2603.23405"
 url_code: "https://github.com/lunjohnzhang/MD-PIBT"
 url_dataset: ""
-url_poster: ""
+url_poster: "https://drive.google.com/file/d/1M2N0XRxEIlLKpyDnPNf2tXP0poByKCvN/view?usp=sharing"
 url_project: ""
-url_slides: ""
+url_slides: "https://1drv.ms/p/c/6847b8d033285874/IQBaIYSMSIViTIskdm9Y_R-OAclyfY874tiU95SIu9rRR6o?e=i7tYsN"
 url_source: ""
 url_video: "https://drive.google.com/file/d/17yvQbRzXKzzJ2fYr4LuE2J-1X8jafvWh/view?usp=sharing"
 
@@ -55,7 +55,7 @@ image:
   preview_only: false
 
 date: 2026-06-15T00:00:00.000Z
-doi: 10.48550/arXiv.2603.23405
+doi: 10.1109/IROS61738.2026.11776831
 
 profile: false
 share: false
@@ -110,8 +110,9 @@ Our experiments show that MD-PIBT significantly outperforms EPIBT [[2]](#referen
   author    = {Zixiang Jiang and Yulun Zhang and Rishi Veerapaneni and Jiaoyang Li},
   title     = {Planning over MAPF Agent Dependencies via Multi-Dependency PIBT},
   booktitle = {Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-  pages     = {},
-  year      = {2026}
+  pages     = {1077--1084},
+  year      = {2026},
+  doi       = {10.1109/IROS61738.2026.11776831}
 }
 ```
 
